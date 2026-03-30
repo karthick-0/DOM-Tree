@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Manipulation </title>
+</head>
+<body>
+
+
+  <h2 id="heading">Hello World</h2>
+
+  <div id="box">Styled Box</div>
+
+  <p id="para">Original paragraph</p>
+
+  <p id="text">Modify me</p>
+
+  <br>
+  <button onclick="changeAll()">Click to Change Everything</button>
+
+  <script>
+    function changeAll() {
+      // 1. Change text using getElementById
+      document.getElementById("heading").innerText = "Text changed!";
+
+      // 2. Select element and change style
+      let box = document.getElementById("box");
+      box.style.backgroundColor = "lightblue";
+      box.style.padding = "10px";
+      box.style.borderRadius = "10px";
+
+      // 3. Change paragraph content
+      document.getElementById("para").innerHTML = "New paragraph content!";
+
+      // 4. Change color and font size
+      let text = document.getElementById("text");
+      text.style.color = "red";
+      text.style.fontSize = "30px";
+    }
+  </script>
+
+</body>
+</html>
